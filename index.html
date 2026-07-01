@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Comando de Voo: Vancouver para Tóquio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="dashboard">
+        <section class="painel-controle">
+            <header>
+                <h1 class="titulo-neon">TRAJETO: PACÍFICO</h1>
+                <div class="progresso-container">
+                    <div id="barra-progresso" class="barra-progresso"></div>
+                </div>
+            </header>
+
+            <div id="caixa-texto" class="console-texto">
+                Iniciando sistemas de navegação...
+            </div>
+
+            <div id="caixa-botoes" class="lista-decisoes">
+                </div>
+        </section>
+
+        <aside class="painel-visual">
+            <div class="moldura-imagem">
+                <img id="imagem-cenario" src="" alt="Visual do destino">
+            </div>
+
+            <div class="stats-container">
+                <div class="stat-box">
+                    <span class="label">DISTÂNCIA TOTAL</span>
+                    <span id="status-distancia" class="valor">0</span> <span class="unidade">KM</span>
+                </div>
+                <div class="stat-box">
+                    <span class="label">TEMPO DE VOO</span>
+                    <span id="status-tempo" class="valor">0</span> <span class="unidade">HRS</span>
+                </div>
+            </div>
+        </aside>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
